@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <title>Data Report - sales_data.csv</title>
+  <style>
+    @keyframes crt-flicker { 0% { opacity: 0.97; } 50% { opacity: 1; } 100% { opacity: 0.98; } }
+    body { font-family: 'Consolas', 'Courier New', monospace; background: #010A03; margin: 0; padding: 30px; color: #33FF66; animation: crt-flicker 4s infinite; }
+    .container { max-width: 900px; margin: 0 auto; background: #000000; padding: 40px; border: 1px solid #0F4D1F; box-shadow: 0 0 25px rgba(0,255,65,0.15); position: relative; }
+    .container::before { content: ''; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(rgba(0,0,0,0) 0px, rgba(0,0,0,0) 2px, rgba(0,0,0,0.25) 3px); }
+    h1 { color: #00FF41; margin-bottom: 5px; border-bottom: 3px solid #00FF41; padding-bottom: 15px; text-shadow: 0 0 8px rgba(0,255,65,0.6); letter-spacing: 1px; }
+    h1::before { content: '> '; }
+    h2 { color: #00FF41; margin-top: 35px; border-left: 4px solid #00FF41; padding-left: 12px; }
+    h2::before { content: '[ '; } h2::after { content: ' ]'; }
+    .meta { color: #2F8F52; font-size: 13px; margin-bottom: 20px; }
+    .overview { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; margin: 20px 0; }
+    .card { background: #03150B; padding: 20px; border: 1px solid #0F4D1F; border-left: 4px solid #00FF41; }
+    .card-label { color: #2F8F52; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; }
+    .card-value { color: #00FF41; font-size: 28px; font-weight: bold; margin-top: 5px; text-shadow: 0 0 6px rgba(0,255,65,0.5); }
+    .column-block { background: #010A03; padding: 20px; margin: 15px 0; border: 1px solid #0F4D1F; }
+    .column-name { color: #00FF41; font-size: 18px; font-weight: bold; margin-bottom: 10px; }
+    .badge { display: inline-block; padding: 3px 10px; border-radius: 2px; font-size: 11px; font-weight: bold; margin-left: 8px; border: 1px solid currentColor; }
+    .badge-numeric { background: #00251A; color: #33FFC9; }
+    .badge-text { background: #242000; color: #CFFF04; }
+    .badge-date { background: #1A0026; color: #C77DFF; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+    td { padding: 8px 12px; border-bottom: 1px solid #0F4D1F; }
+    td:first-child { color: #2F8F52; width: 40%; }
+    td:last-child { font-weight: bold; color: #33FF66; }
+    .footer { text-align: center; color: #2F8F52; margin-top: 40px; padding-top: 20px; border-top: 1px solid #0F4D1F; font-size: 12px; }
+    .top-value-count { color: #2F8F52; font-style: normal; }
+  </style>
+</head>
+<body>
+  <div class='container'>
+    <h1>Data Analysis Report</h1>
+    <div class='meta'>File: <strong>sales_data.csv</strong> &nbsp;|&nbsp; 
+    Generated: 2026-07-13 12:25:41</div>
+    <h2>Overview</h2>
+    <div class='overview'>
+      <div class='card'><div class='card-label'>Total Rows</div><div class='card-value'>50</div></div>
+      <div class='card'><div class='card-label'>Total Columns</div><div class='card-value'>10</div></div>
+      <div class='card'><div class='card-label'>Numeric Columns</div><div class='card-value'>4</div></div>
+      <div class='card'><div class='card-label'>Text Columns</div><div class='card-value'>5</div></div>
+    </div>
+    <h2>Column Analysis</h2>
+    <div class='column-block'>
+      <div class='column-name'>order_id<span class='badge badge-numeric'>NUMERIC</span></div>
+      <table>
+        <tr><td>Total Values</td><td>50</td></tr>
+        <tr><td>Non-Empty Values</td><td>50</td></tr>
+        <tr><td>Missing Values</td><td>0</td></tr>
+        <tr><td>Unique Values</td><td>50</td></tr>
+        <tr><td>Minimum</td><td>1001.00</td></tr>
+        <tr><td>Maximum</td><td>1050.00</td></tr>
+        <tr><td>Sum</td><td>51275.00</td></tr>
+        <tr><td>Mean (Average)</td><td>1025.50</td></tr>
+        <tr><td>Median</td><td>1025.50</td></tr>
+        <tr><td>Standard Deviation</td><td>14.43</td></tr>
+        <tr><td>Range</td><td>49.00</td></tr>
+      </table>
+    </div>
+    <div class='column-block'>
+      <div class='column-name'>order_date<span class='badge badge-date'>DATE</span></div>
+      <table>
+        <tr><td>Total Values</td><td>50</td></tr>
+        <tr><td>Non-Empty Values</td><td>50</td></tr>
+        <tr><td>Missing Values</td><td>0</td></tr>
+        <tr><td>Unique Values</td><td>25</td></tr>
+      </table>
+    </div>
+    <div class='column-block'>
+      <div class='column-name'>customer_name<span class='badge badge-text'>TEXT</span></div>
+      <table>
+        <tr><td>Total Values</td><td>50</td></tr>
+        <tr><td>Non-Empty Values</td><td>50</td></tr>
+        <tr><td>Missing Values</td><td>0</td></tr>
+        <tr><td>Unique Values</td><td>26</td></tr>
+        <tr><td>Top Values</td><td>Alice Johnson <em class='top-value-count'>(2 times)</em><br>Bob Smith <em class='top-value-count'>(2 times)</em><br>Charlie Brown <em class='top-value-count'>(2 times)</em><br>Diana Prince <em class='top-value-count'>(2 times)</em><br>Ethan Hunt <em class='top-value-count'>(2 times)</em></td></tr>
+      </table>
+    </div>
+    <div class='column-block'>
+      <div class='column-name'>product<span class='badge badge-text'>TEXT</span></div>
+      <table>
+        <tr><td>Total Values</td><td>50</td></tr>
+        <tr><td>Non-Empty Values</td><td>50</td></tr>
+        <tr><td>Missing Values</td><td>0</td></tr>
+        <tr><td>Unique Values</td><td>8</td></tr>
+        <tr><td>Top Values</td><td>Wireless Mouse <em class='top-value-count'>(7 times)</em><br>USB Cable <em class='top-value-count'>(7 times)</em><br>Notebook <em class='top-value-count'>(7 times)</em><br>Laptop Stand <em class='top-value-count'>(6 times)</em><br>Water Bottle <em class='top-value-count'>(6 times)</em></td></tr>
+      </table>
+    </div>
+    <div class='column-block'>
+      <div class='column-name'>category<span class='badge badge-text'>TEXT</span></div>
+      <table>
+        <tr><td>Total Values</td><td>50</td></tr>
+        <tr><td>Non-Empty Values</td><td>50</td></tr>
+        <tr><td>Missing Values</td><td>0</td></tr>
+        <tr><td>Unique Values</td><td>3</td></tr>
+        <tr><td>Top Values</td><td>Electronics <em class='top-value-count'>(20 times)</em><br>Home <em class='top-value-count'>(17 times)</em><br>Stationery <em class='top-value-count'>(13 times)</em></td></tr>
+      </table>
+    </div>
+    <div class='column-block'>
+      <div class='column-name'>quantity<span class='badge badge-numeric'>NUMERIC</span></div>
+      <table>
+        <tr><td>Total Values</td><td>50</td></tr>
+        <tr><td>Non-Empty Values</td><td>50</td></tr>
+        <tr><td>Missing Values</td><td>0</td></tr>
+        <tr><td>Unique Values</td><td>12</td></tr>
+        <tr><td>Minimum</td><td>1.00</td></tr>
+        <tr><td>Maximum</td><td>15.00</td></tr>
+        <tr><td>Sum</td><td>212.00</td></tr>
+        <tr><td>Mean (Average)</td><td>4.24</td></tr>
+        <tr><td>Median</td><td>3.50</td></tr>
+        <tr><td>Standard Deviation</td><td>2.95</td></tr>
+        <tr><td>Range</td><td>14.00</td></tr>
+      </table>
+    </div>
+    <div class='column-block'>
+      <div class='column-name'>unit_price<span class='badge badge-numeric'>NUMERIC</span></div>
+      <table>
+        <tr><td>Total Values</td><td>50</td></tr>
+        <tr><td>Non-Empty Values</td><td>50</td></tr>
+        <tr><td>Missing Values</td><td>0</td></tr>
+        <tr><td>Unique Values</td><td>8</td></tr>
+        <tr><td>Minimum</td><td>4.25</td></tr>
+        <tr><td>Maximum</td><td>49.99</td></tr>
+        <tr><td>Sum</td><td>998.62</td></tr>
+        <tr><td>Mean (Average)</td><td>19.97</td></tr>
+        <tr><td>Median</td><td>12.50</td></tr>
+        <tr><td>Standard Deviation</td><td>14.82</td></tr>
+        <tr><td>Range</td><td>45.74</td></tr>
+      </table>
+    </div>
+    <div class='column-block'>
+      <div class='column-name'>total_amount<span class='badge badge-numeric'>NUMERIC</span></div>
+      <table>
+        <tr><td>Total Values</td><td>50</td></tr>
+        <tr><td>Non-Empty Values</td><td>50</td></tr>
+        <tr><td>Missing Values</td><td>0</td></tr>
+        <tr><td>Unique Values</td><td>37</td></tr>
+        <tr><td>Minimum</td><td>17.50</td></tr>
+        <tr><td>Maximum</td><td>149.97</td></tr>
+        <tr><td>Sum</td><td>2885.22</td></tr>
+        <tr><td>Mean (Average)</td><td>57.70</td></tr>
+        <tr><td>Median</td><td>49.99</td></tr>
+        <tr><td>Standard Deviation</td><td>31.44</td></tr>
+        <tr><td>Range</td><td>132.47</td></tr>
+      </table>
+    </div>
+    <div class='column-block'>
+      <div class='column-name'>region<span class='badge badge-text'>TEXT</span></div>
+      <table>
+        <tr><td>Total Values</td><td>50</td></tr>
+        <tr><td>Non-Empty Values</td><td>50</td></tr>
+        <tr><td>Missing Values</td><td>0</td></tr>
+        <tr><td>Unique Values</td><td>4</td></tr>
+        <tr><td>Top Values</td><td>North <em class='top-value-count'>(13 times)</em><br>South <em class='top-value-count'>(13 times)</em><br>East <em class='top-value-count'>(12 times)</em><br>West <em class='top-value-count'>(12 times)</em></td></tr>
+      </table>
+    </div>
+    <div class='column-block'>
+      <div class='column-name'>payment_method<span class='badge badge-text'>TEXT</span></div>
+      <table>
+        <tr><td>Total Values</td><td>50</td></tr>
+        <tr><td>Non-Empty Values</td><td>50</td></tr>
+        <tr><td>Missing Values</td><td>0</td></tr>
+        <tr><td>Unique Values</td><td>4</td></tr>
+        <tr><td>Top Values</td><td>Credit Card <em class='top-value-count'>(22 times)</em><br>PayPal <em class='top-value-count'>(12 times)</em><br>Debit Card <em class='top-value-count'>(8 times)</em><br>Cash <em class='top-value-count'>(8 times)</em></td></tr>
+      </table>
+    </div>
+    <div class='footer'>Generated by Data Report Generator</div>
+  </div>
+</body>
+</html>

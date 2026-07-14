@@ -1,0 +1,32 @@
+{
+  "version": "0.2",
+  "words": [
+    "Consolas",
+    "SCANLINE",
+    "padx",
+    "pady",
+    "borderwidth",
+    "fieldbackground",
+    "rowheight",
+    "troughcolor",
+    "bordercolor",
+    "arrowcolor",
+    "darkcolor",
+    "lightcolor",
+    "highlightthickness",
+    "highlightbackground",
+    "highlightcolor",
+    "activebackground",
+    "activeforeground",
+    "disabledforeground",
+    "insertbackground",
+    "selectbackground",
+    "selectforeground",
+    "xscrollcommand",
+    "yscrollcommand",
+    "minwidth",
+    "winfo",
+    "askopenfilename",
+    "filetypes"
+  ]
+}

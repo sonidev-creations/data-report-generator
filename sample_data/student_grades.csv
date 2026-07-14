@@ -1,0 +1,31 @@
+student_id,student_name,age,gender,department,math_score,science_score,english_score,total_score,grade
+S001,Aarav Kumar,19,Male,Computer Science,85,92,78,255,A
+S002,Aditi Sharma,20,Female,Electronics,72,88,85,245,A
+S003,Rohan Patel,18,Male,Mechanical,65,70,72,207,B
+S004,Priya Singh,21,Female,Computer Science,90,95,88,273,A+
+S005,Vikram Reddy,20,Male,Civil,58,62,68,188,C
+S006,Ananya Gupta,19,Female,Electronics,80,85,82,247,A
+S007,Karan Verma,22,Male,Mechanical,75,78,80,233,B+
+S008,Meera Iyer,20,Female,Computer Science,95,90,92,277,A+
+S009,Arjun Menon,21,Male,Civil,68,72,75,215,B
+S010,Sneha Kapoor,19,Female,Electronics,82,86,79,247,A
+S011,Rahul Nair,20,Male,Computer Science,88,91,85,264,A
+S012,Divya Rao,22,Female,Mechanical,70,74,76,220,B
+S013,Aditya Mehta,19,Male,Civil,62,65,70,197,C
+S014,Ishita Joshi,20,Female,Computer Science,92,88,90,270,A+
+S015,Nikhil Bhat,21,Male,Electronics,78,80,74,232,B+
+S016,Kavya Pillai,19,Female,Mechanical,72,76,78,226,B+
+S017,Sameer Khan,20,Male,Computer Science,85,89,82,256,A
+S018,Riya Malhotra,21,Female,Civil,66,70,72,208,B
+S019,Tarun Desai,19,Male,Electronics,80,84,78,242,A
+S020,Anjali Suresh,22,Female,Computer Science,93,95,89,277,A+
+S021,Vivek Chauhan,20,Male,Mechanical,68,72,74,214,B
+S022,Pooja Batra,19,Female,Electronics,84,88,86,258,A
+S023,Rajat Saxena,21,Male,Civil,60,65,70,195,C
+S024,Neha Trivedi,20,Female,Computer Science,89,92,87,268,A
+S025,Manish Bhatia,22,Male,Mechanical,74,77,80,231,B+
+S026,Simran Kaur,19,Female,Electronics,86,90,84,260,A
+S027,Yash Mishra,20,Male,Computer Science,91,88,85,264,A
+S028,Tanvi Sinha,21,Female,Civil,70,74,76,220,B
+S029,Ayush Jain,19,Male,Mechanical,72,75,73,220,B
+S030,Rhea Choudhary,20,Female,Electronics,88,92,89,269,A

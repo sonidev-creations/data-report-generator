@@ -1,0 +1,134 @@
+======================================================================
+               DATA ANALYSIS REPORT
+======================================================================
+  File          : sample_sales_data.csv
+  Generated     : 2026-07-13 11:36:57
+======================================================================
+
+OVERVIEW
+----------------------------------------------------------------------
+  Total Rows        : 50
+  Total Columns     : 10
+  Numeric Columns   : 4
+  Text Columns      : 5
+
+COLUMN ANALYSIS
+----------------------------------------------------------------------
+
+  [order_id]  (Type: numeric)
+    Total Values      : 50
+    Non-Empty Values  : 50
+    Missing Values    : 0
+    Unique Values     : 50
+    Minimum           : 1001.00
+    Maximum           : 1050.00
+    Sum               : 51275.00
+    Mean (Average)    : 1025.50
+    Median            : 1025.50
+    Std. Deviation    : 14.43
+    Range             : 49.00
+
+  [order_date]  (Type: date)
+    Total Values      : 50
+    Non-Empty Values  : 50
+    Missing Values    : 0
+    Unique Values     : 25
+
+  [customer_name]  (Type: text)
+    Total Values      : 50
+    Non-Empty Values  : 50
+    Missing Values    : 0
+    Unique Values     : 26
+    Top Values        :
+      - Alice Johnson (2 times)
+      - Bob Smith (2 times)
+      - Charlie Brown (2 times)
+      - Diana Prince (2 times)
+      - Ethan Hunt (2 times)
+
+  [product]  (Type: text)
+    Total Values      : 50
+    Non-Empty Values  : 50
+    Missing Values    : 0
+    Unique Values     : 8
+    Top Values        :
+      - Wireless Mouse (7 times)
+      - USB Cable (7 times)
+      - Notebook (7 times)
+      - Laptop Stand (6 times)
+      - Water Bottle (6 times)
+
+  [category]  (Type: text)
+    Total Values      : 50
+    Non-Empty Values  : 50
+    Missing Values    : 0
+    Unique Values     : 3
+    Top Values        :
+      - Electronics (20 times)
+      - Home (17 times)
+      - Stationery (13 times)
+
+  [quantity]  (Type: numeric)
+    Total Values      : 50
+    Non-Empty Values  : 50
+    Missing Values    : 0
+    Unique Values     : 12
+    Minimum           : 1.00
+    Maximum           : 15.00
+    Sum               : 212.00
+    Mean (Average)    : 4.24
+    Median            : 3.50
+    Std. Deviation    : 2.95
+    Range             : 14.00
+
+  [unit_price]  (Type: numeric)
+    Total Values      : 50
+    Non-Empty Values  : 50
+    Missing Values    : 0
+    Unique Values     : 8
+    Minimum           : 4.25
+    Maximum           : 49.99
+    Sum               : 998.62
+    Mean (Average)    : 19.97
+    Median            : 12.50
+    Std. Deviation    : 14.82
+    Range             : 45.74
+
+  [total_amount]  (Type: numeric)
+    Total Values      : 50
+    Non-Empty Values  : 50
+    Missing Values    : 0
+    Unique Values     : 37
+    Minimum           : 17.50
+    Maximum           : 149.97
+    Sum               : 2885.22
+    Mean (Average)    : 57.70
+    Median            : 49.99
+    Std. Deviation    : 31.44
+    Range             : 132.47
+
+  [region]  (Type: text)
+    Total Values      : 50
+    Non-Empty Values  : 50
+    Missing Values    : 0
+    Unique Values     : 4
+    Top Values        :
+      - North (13 times)
+      - South (13 times)
+      - East (12 times)
+      - West (12 times)
+
+  [payment_method]  (Type: text)
+    Total Values      : 50
+    Non-Empty Values  : 50
+    Missing Values    : 0
+    Unique Values     : 4
+    Top Values        :
+      - Credit Card (22 times)
+      - PayPal (12 times)
+      - Debit Card (8 times)
+      - Cash (8 times)
+
+======================================================================
+               END OF REPORT
+======================================================================
